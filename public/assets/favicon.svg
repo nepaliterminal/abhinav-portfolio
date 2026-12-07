@@ -1,0 +1,23 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="64"
+  height="64"
+  viewBox="0 0 64 64"
+>
+  <rect width="64" height="64" rx="32" fill="#203b32" />
+  <text
+    x="31"
+    y="45"
+    text-anchor="middle"
+    fill="#f4f3ed"
+    font-family="Georgia,serif"
+    font-size="49"
+  >
+    a
+  </text>
+  <path
+    d="M49 5v16M41 13h16M43 7l12 12M55 7 43 19"
+    stroke="#d8f9aa"
+    stroke-width="3"
+  />
+</svg>
