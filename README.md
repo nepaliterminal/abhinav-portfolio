@@ -10,7 +10,7 @@ python3 -m http.server 4175 --bind 127.0.0.1 --directory public
 
 ## Deploy a preview
 
-Use Vercel’s **Other** framework preset, no install or build command, and `public` as the output directory. Deploy the PR branch as **Preview**, not Production. The configuration and page both prevent indexing while this is a preview.
+Use Vercel’s **Other** framework preset, no install or build command, and `public` as the output directory. Deploy the PR branch as **Preview**, not Production. The configuration and page both prevent indexing while this is a preview. Keep crawling allowed in `robots.txt` so search engines can read those `noindex` directives; a crawl block can leave a discovered URL listed in results.
 
 For the connected Vercel MCP API, explicitly use `target: "staging"` for previews: omitting `target` unexpectedly selected Production for the first upload, despite the tool’s documented preview default. The corrected preview uses the explicit staging target. Production routes were replaced with a 404-only placeholder, so no production domain serves the portfolio. Do not promote the portfolio without approval.
 
